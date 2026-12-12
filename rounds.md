@@ -8,23 +8,23 @@ Ten things I saved, in a row. The LLM got me.md and the list, never my ticks. +1
 |---|---|---|---|---|
 | 1 | [Kun Chen on minimizing human attention and productivity-boosting workflow changes](https://x.com/kunchenguid/status/2113773744925921289) (@kunchenguid, 23 Oct) | Near | yes | 0 |
 | 2 | [Hassan's image-and-video post saying he's done reading IKEA instructions](https://x.com/nutlope/status/2113715630386077804) (@nutlope, 23 Oct) |  |  |  |
-| 3 | [Greg Isenberg's list of obvious, good startup ideas right now](https://x.com/gregisenberg/status/2113721373482987970) (@gregisenberg, 23 Oct) |  | yes | -1 |
+| 3 | [Greg Isenberg's list of obvious, good startup ideas right now](https://x.com/gregisenberg/status/2113721373482987970) (@gregisenberg, 23 Oct) |  |  |  |
 | 4 | [Aaron Levie arguing autonomous systems have ended security through obscurity](https://x.com/levie/status/2113499900399034689) (@levie, 23 Oct) |  |  |  |
 | 5 | [Elaya's AI-assisted landing page designs and open-source designer skill](https://x.com/elayadesigns/status/2114049200749175174) (@elayadesigns, 24 Oct) |  | yes | -1 |
 | 6 | [Harrison Chase shares LangChain's five-part recipe for company agent harnesses](https://x.com/hwchase17/status/2114041443836903662) (@hwchase17, 24 Oct) | Near | yes | 0 |
-| 7 | [Tak reports Anthropic advising removal of unnecessary subagents](https://x.com/cherry_mx_reds/status/2113969070118666670) (@cherry_mx_reds, 24 Oct) |  |  |  |
+| 7 | [Tak reports Anthropic advising removal of unnecessary subagents](https://x.com/cherry_mx_reds/status/2113969070118666670) (@cherry_mx_reds, 24 Oct) |  | yes | -1 |
 | 8 | [Will Manidis on data broker and lab postings revealing AI's frontier](https://x.com/WillManidis/status/2114062401389932975) (@WillManidis, 24 Oct) | Taught |  | missed |
 | 9 | [Chamath quoting Perkins report passage about Claude's poor drafting attempt](https://x.com/chamath/status/2114036300936520047) (@chamath, 24 Oct) |  |  |  |
 | 10 | [Nassim Taleb arguing the problem is many adults, not AI intelligence](https://x.com/nntaleb/status/2113811517955260525) (@nntaleb, 24 Oct) |  |  |  |
 
-Its reply: `3, 5, 6, 1`
+Its reply: `1, 5, 6, 7`
 
 Written into me.md:
 
 ```
 Round 1 · 10 things · score -2 of 10
 - Matched (it picked, I used): none
-- It picked, I did not use: Greg Isenberg's list of obvious, good startup ideas right now; Elaya's AI-assisted landing page designs and open-source designer skill
+- It picked, I did not use: Elaya's AI-assisted landing page designs and open-source designer skill; Tak reports Anthropic advising removal of unnecessary subagents
 - I used, it missed: Will Manidis on data broker and lab postings revealing AI's frontier
 - It picked, same theme as something I taught, not counted: Kun Chen on minimizing human attention and productivity-boosting workflow changes; Harrison Chase shares LangChain's five-part recipe for company agent harnesses
   why, Will Manidis on data broker and lab postings revealing AI's frontier: I taught this on 3 Nov, in Office hour, 3 Nov: Your sheet is the data.
@@ -33,9 +33,9 @@ Round 1 · 10 things · score -2 of 10
 My judgment in three lines, after this round:
 
 ```
-- I save things that tie directly to something I'm already working on or teaching, not things that just sound like good startup ideas.
-- I use material that explains how AI actually works in practice, like what data and postings reveal about the frontier, more than idea lists or design showcases.
-- I skip general trend roundups and tool announcements, and I pick up things that sharpen a point I'm making to students.
+- I save things that point to what I'm actually teaching or about to teach, not things that just look useful or trendy.
+- I skip tool and design showcases, and tips on agent setup, even when they are on theme.
+- I use pieces that give me a sharp, concrete way to explain a point to students, like data and the frontier in a sheet.
 ```
 
 ## Round 2: saved 19 to 23 October, 25% (10 of 40)
@@ -74,12 +74,12 @@ Round 2 · 10 things · score 10 of 40
 My judgment in three lines, after this round:
 
 ```
-- I save deep, technical pieces on how AI agents work, such as evals, harnesses, memory and tool calling, and I skip startup idea lists and design or landing page content.
-- I use what backs up or sharpens what I am already teaching, so my saves follow my current lectures more than my own startup plans.
-- I value pieces that read the AI frontier from real signals, like data and lab postings, over general trend or opportunity lists.
+- I save things that match a topic I am teaching in a specific class, like evals, harnesses, agent memory, tool calling, or data as the source of truth.
+- I skip things that are only near my themes, such as productivity workflows, company agent recipes, or data marketplaces, unless they tie to a lesson I taught.
+- I pass on design showcases and tool-advice news, even when they are about AI, because they don't help my students take one system to demo day.
 ```
 
-## Round 3: saved 16 to 19 October, 95% (19 of 20)
+## Round 3: saved 16 to 19 October, 100% (20 of 20)
 
 | # | What I saved | Did I teach it? | It picked | Points |
 |---|---|---|---|---|
@@ -89,21 +89,21 @@ My judgment in three lines, after this round:
 | 4 | [Elorian team launches Glimpse, a visual reasoning model](https://x.com/deedydas/status/2111342727044665427) (@deedydas, 17 Oct) |  |  |  |
 | 5 | [Using DGX Sparks and RTX GPUs for ML quantisation work](https://x.com/0xSero/status/2111600777617657976) (@0xSero, 17 Oct) |  |  |  |
 | 6 | [Record 1.82 billion daily DeepSeek tokens across concurrent agent sessions](https://x.com/0xSero/status/2111604220625568055) (@0xSero, 17 Oct) |  |  |  |
-| 7 | [Report: better AI models aren't necessarily attracting more developer usage](https://x.com/theinformation/status/2111857344296390929) (@theinformation, 18 Oct) |  | yes | -1 |
+| 7 | [Report: better AI models aren't necessarily attracting more developer usage](https://x.com/theinformation/status/2111857344296390929) (@theinformation, 18 Oct) |  |  |  |
 | 8 | [Endorsement of a take on RL data startups, noting profit-sharing](https://x.com/zixihong_/status/2111949502160785890) (@zixihong_, 18 Oct) | Near |  |  |
 | 9 | [Claimed Chinese paper arguing the loop should write its harness](https://x.com/virgilxbt/status/2111890105028022608) (@virgilxbt, 18 Oct) | Taught | yes | +10 |
 | 10 | [Google Research's harness²: techniques for self-improving harnesses with fixed models](https://x.com/sydneyrunkle/status/2112043827553005651) (@sydneyrunkle, 19 Oct) | Taught | yes | +10 |
 
-Its reply: `3, 7, 9, 10`
+Its reply: `3, 9, 10`
 
-With only my North Star in me.md, the same list scored 90%.
+With only my North Star in me.md, the same list scored 95%.
 
 Written into me.md:
 
 ```
-Round 3 · 10 things · score 19 of 20
+Round 3 · 10 things · score 20 of 20
 - Matched (it picked, I used): Claimed Chinese paper arguing the loop should write its harness; Google Research's harness²: techniques for self-improving harnesses with fixed models
-- It picked, I did not use: Report: better AI models aren't necessarily attracting more developer usage
+- It picked, I did not use: none
 - I used, it missed: none
 - It picked, same theme as something I taught, not counted: Praise for past.dev, long-term multiplayer memory for AI agents
   why, Claimed Chinese paper arguing the loop should write its harness: I taught this on 22 Nov, in Masterclass: Harness Engineering 2.0.
@@ -113,7 +113,7 @@ Round 3 · 10 things · score 19 of 20
 My judgment in three lines, after this round:
 
 ```
-- I save technical material on how agents actually work, like harnesses, evals, memory, and tool calling, more than general AI news.
-- I skip startup idea lists, design showcases, and market or usage reports, even when they fit my founder goal.
-- I tend to save things that back up topics I'm already teaching or have just taught, and I rarely save things outside that.
+- I save things that connect to what I am teaching C8 right now, like harnesses, evals, agent memory, and data.
+- I use papers, benchmarks, and explainers that give me a clear idea to hand students, not product launches or marketplace news.
+- I skip design tools, subagent advice, and general productivity tips that don't tie to a lesson.
 ```

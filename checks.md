@@ -12,7 +12,7 @@ Twenty-four older saves that no round had used. I know which ones I went on to t
 | # | What I saved | Did I teach it? | It picked | Points |
 |---|---|---|---|---|
 | 1 | [Sully says he abandoned vibe coding and now personally reviews all code thoroughly](https://x.com/SullyOmarr/status/2103330025210863908) (@SullyOmarr, 25 Sep) | Taught |  | missed |
-| 2 | [hraness scaled to 1,000 PRs per day using many parallel coding agents](https://x.com/hraness/status/2103632703178285184) (@hraness, 25 Sep) |  | yes | -1 |
+| 2 | [hraness scaled to 1,000 PRs per day using many parallel coding agents](https://x.com/hraness/status/2103632703178285184) (@hraness, 25 Sep) |  |  |  |
 | 3 | [Matt Pocock recommends Lauren's talk on shipping 2,500 PRs with locked-down agents](https://x.com/mattpocockuk/status/2103431302527508886) (@mattpocockuk, 25 Sep) | Near |  |  |
 | 4 | [Akshay Kothari praises Pat Grady's talk on the gap between AI capability and adoption](https://x.com/akothari/status/2103973422439292952) (@akothari, 26 Sep) |  |  |  |
 | 5 | [Deedy argues India's underdevelopment stems from decades of poor governance, not late independence](https://x.com/deedydas/status/2103740014731677919) (@deedydas, 26 Sep) |  |  |  |
@@ -42,40 +42,39 @@ Its reply:
 ```
 **Line for gaps.md:**
 
-It picked 14 and 2 and skipped 1, Sully reviewing all code · I would also have picked 1 · I taught it on 10 Oct in Lecture 6: Databases and domain modelling: "Every round you skip understanding adds to a debt"
+I picked only 14 and missed 1 (Sully reviewing all code) · I would have picked 14 and 1 · I taught this on 10 Oct in Lecture 6: Databases and domain modelling: "Every round you skip understanding adds to a debt"
 
 **Fix belongs in:** me.md, under "How I judge, in my words".
 
-**Line I would add:**
-- I also save posts about reviewing and understanding the code AI writes, not only harnesses, evals, memory, and tool calling.
+**Line to add:**
 
-Do you want it added?
+- I save posts about reading and checking AI-written code myself, because I teach that skipping understanding builds debt.
+
+You decide if it goes in.
 ```
 
 | | Files after Part 1 | With the fix in me.md |
 |---|---|---|
-| The fourteen saves the gap came from | -1 of 20 | 9 of 20 |
-| Ten saves it had never seen | 0 of 10 | 0 of 10 |
+| The fourteen saves the gap came from | 0 of 20 | 10 of 20 |
+| Ten saves it had never seen | 10 of 10 | 10 of 10 |
 
-The fix worked where it came from and nowhere else.
+The fix found the post it came from. The new ten were already right, before and after.
 
 ## What the checks did
 
-The rule passed every pick. The second chat said yes to all 9 picks in the tests, the wrong one too. Its one no came in Part 3.
+The rule passed every pick. The second chat said no twice, both times on a near pick. It never stopped a pick I taught.
 
 | It picked | Test | Did I teach it? | Line in my files? | Second chat | Why |
 |---|---|---|---|---|---|
-| [Richard post explaining agent loop, sandbox, S3 git memory backup, and available skills](https://x.com/RMladek/status/2105057398566367666) | 14 saves, before the fix | Near | yes | yes | The post is about how an agent works inside (the loop, sandbox, memory backup, skills), which is the technical material your line says you save, and it matches your saved harness and memory items. |
-| [hraness scaled to 1,000 PRs per day using many parallel coding agents](https://x.com/hraness/status/2103632703178285184) | 14 saves, before the fix | No | yes | yes | Harnesses are a topic you taught on 22 Nov (Harness Engineering 2.0) and 28 Nov (Lecture 16), and you saved the matching harness items in Round 3. |
-| [Sully says he abandoned vibe coding and now personally reviews all code thoroughly](https://x.com/SullyOmarr/status/2103330025210863908) | 14 saves, after the fix | Taught | yes | yes | The post is about reviewing the code AI writes, which is exactly what that line says you save, and nothing in your other files says to skip it. |
-| [hraness scaled to 1,000 PRs per day using many parallel coding agents](https://x.com/hraness/status/2103632703178285184) | 14 saves, after the fix | No | yes | yes | The post is about a harness (the setup that runs coding agents), which is the technical agent material you save, and you used similar harness items in rounds 2 and 3. |
-| [Richard post explaining agent loop, sandbox, S3 git memory backup, and available skills](https://x.com/RMladek/status/2105057398566367666) | 14 saves, after the fix | Near | yes | yes | The post covers how an agent works inside (its loop, sandbox, memory backup, and skills), which is the technical material your line says you save. |
-| [Cindy Sridharan proposes debugging framework for agents when you can't read the code](https://x.com/copyconstruct/status/2108967806666715591) | 10 new saves, before the fix | Near | yes | yes | A debugging framework for agents is technical material on how agents actually work, which is the kind of thing your line says you save over general AI news. |
-| [Kun Chen clarifies his post: agent-written tests unproven, human guidance and e2e matter](https://x.com/kunchenguid/status/2108055737188671760) | 10 new saves, before the fix | Near | yes | yes | The post is about testing and checking agent work, which is the "Verify and automate" topic you taught on 29 Nov, and it is technical material on how agents work. |
-| [Cindy Sridharan proposes debugging framework for agents when you can't read the code](https://x.com/copyconstruct/status/2108967806666715591) | 10 new saves, after the fix | Near | yes | yes | The post is about understanding what an agent's AI-written code is doing when you can't read it, which is what your line says you save. |
-| [Kun Chen clarifies his post: agent-written tests unproven, human guidance and e2e matter](https://x.com/kunchenguid/status/2108055737188671760) | 10 new saves, after the fix | Near | yes | yes | The post is about how far to trust tests an agent writes and how to check them, which fits your evals and "verify" topics. Your rule on reviewing the code AI writes backs it up more directly than the named line does. |
-| [Aaron Levie says agents should eventually choose their own harness](https://x.com/levie/status/2109788979952558255) | Part 3, the week | Taught | yes | yes | It's about agent harnesses, the same theme as the two self-improving harness items you used in Round 3 and the harness lectures you taught. |
-| [Alok fine-tuned Qwen3.5-4B into a decision model, reaching 80% accuracy](https://x.com/analogalok/status/2109244293135339916) | Part 3, the week | Near | yes | no | That line is a past pick the files list as "not counted", so it shows no sign you saved or used it, and nothing else in your files mentions fine-tuning small models. |
+| [Richard post explaining agent loop, sandbox, S3 git memory backup, and available skills](https://x.com/RMladek/status/2105057398566367666) | 14 saves, before the fix | Near | yes | yes | The post covers the agent loop (the harness) and memory backup, which are the topics you are teaching C8 now, and your past matches were harness explainers like this. |
+| [Sully says he abandoned vibe coding and now personally reviews all code thoroughly](https://x.com/SullyOmarr/status/2103330025210863908) | 14 saves, after the fix | Taught | yes | yes | Sully reviewing all his AI-written code himself is the same habit you teach, and it matches your saved rule about reading and checking AI-written code yourself. |
+| [Richard post explaining agent loop, sandbox, S3 git memory backup, and available skills](https://x.com/RMladek/status/2105057398566367666) | 14 saves, after the fix | Near | yes | yes | The post explains how an agent is built (loop, sandbox, memory), which is the harness and agent memory teaching you do now, and it is an explainer, not a product launch. |
+| [Cindy Sridharan proposes debugging framework for agents when you can't read the code](https://x.com/copyconstruct/status/2108967806666715591) | 10 new saves, before the fix | Near | yes | yes | The line lists harnesses and evals, and debugging an agent you can't read is a way of checking that it works, which ties to your "Verify and automate" masterclass and to your North Star goal of students verifying their own system. |
+| [Chamath highlights Satya Nadella's article on models as insider risks, verification, evidence](https://x.com/chamath/status/2108939308350775596) | 10 new saves, before the fix | Taught | yes | yes | It's an article, not a product launch or marketplace news, and its verification and evidence angle ties to what you teach (evals, "Verify and automate") and to your North Star of students who verify what they ship. |
+| [Cindy Sridharan proposes debugging framework for agents when you can't read the code](https://x.com/copyconstruct/status/2108967806666715591) | 10 new saves, after the fix | Near | yes | no | That line is about reading and checking AI-written code yourself, but this post is about debugging agents when you can't read the code, so it fits your other rules (harnesses, evals, a clear idea for students) better than this one. |
+| [Chamath highlights Satya Nadella's article on models as insider risks, verification, evidence](https://x.com/chamath/status/2108939308350775596) | 10 new saves, after the fix | Taught | yes | yes | the line says students "verify" what they ship, and your files show you teach verification (Masterclass: Verify and automate) and save posts on checking AI work, which this article on verification and evidence fits. |
+| [Aaron Levie says agents should eventually choose their own harness](https://x.com/levie/status/2109788979952558255) | Part 3, the week | Taught | yes | yes | Harnesses are a topic you are teaching, and you used the same idea (the loop writing its own harness) in Round 3. |
+| [Martin Tobias says a Claude Code site-performance prompt shows skilled developers still matter](https://x.com/MartinGTobias/status/2110288027721609268) | Part 3, the week | Near | yes | no | The post is a general take that skilled developers still matter, not a guide to reading and checking AI-written code, so it gives you no clear idea to hand students. |
 
 Every post I lost points on was one it never picked. A check on picks cannot see those, so they go to gaps.md.
 

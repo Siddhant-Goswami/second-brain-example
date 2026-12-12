@@ -29,10 +29,10 @@ Read it as a page: https://100x-curriculum.vercel.app/c8/module-2/lecture-16-der
 ## The numbers
 
 - 14 of 109 saved posts carried an idea I taught later. From memory I had ticked only 4 of those as used.
-- Three rounds: 0%, 25%, 95%.
-- With only my North Star, the same LLM scored 50% on round 2, better than my me.md, and between 40% and 90% on round 3.
-- One fix from gaps.md: -1 to 9 of 20 on the saves it came from, 0 of 10 before and after on new ones.
-- The second chat said yes to every pick in the tests, the wrong one too.
+- Three rounds: 0%, 25%, 100%.
+- With only my North Star, the same LLM scored 50% on round 2, better than my me.md, and 95% to 100% on round 3.
+- One fix from gaps.md: 0 to 10 of 20 on the saves it came from. New saves were already at 10 of 10.
+- The second chat said no twice, both times on a near pick.
 - The first weekly digest found one of the two posts I went on to teach.
 
 A good one is honest, not high.

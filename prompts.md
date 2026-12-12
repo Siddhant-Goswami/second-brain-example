@@ -7,7 +7,7 @@ Part 1 prompts come from the assignment page, which builds them from your own fi
 ```
 I am writing my North Star: one sentence, three to six months out, in this shape: "By [month and year], I am [role] doing [thing] at [level, income or scale]."
 
-My draft: By June 2027, I want to become a founder of an AI company, helping one million students apply AI and earn more than they earn now.
+My draft: By June 2027, I am the co-founder of 100xEngineers who teaches its live classes, taking C8 students from a written North Star to one AI system they ship and verify themselves by demo day, each one creating real-world impact.
 
 Do not write it for me. Tell me which of the four parts is missing or vague: the date, the role, the thing I do, the level, income or scale. Then ask me one question at a time until all four are clear. I write the final sentence myself.
 ```
@@ -21,7 +21,7 @@ me.md:
 # Me
 
 ## My North Star
-By June 2027, I want to become a founder of an AI company, helping one million students apply AI and earn more than they earn now.
+By June 2027, I am the co-founder of 100xEngineers who teaches its live classes, taking C8 students from a written North Star to one AI system they ship and verify themselves by demo day, each one creating real-world impact.
 
 ## How I judge what I save
 (nothing yet)
@@ -48,12 +48,12 @@ me.md:
 # Me
 
 ## My North Star
-By June 2027, I want to become a founder of an AI company, helping one million students apply AI and earn more than they earn now.
+By June 2027, I am the co-founder of 100xEngineers who teaches its live classes, taking C8 students from a written North Star to one AI system they ship and verify themselves by demo day, each one creating real-world impact.
 
 ## How I judge what I save
 Round 1 · 10 things · score -2 of 10
 - Matched (it picked, I used): none
-- It picked, I did not use: Greg Isenberg's list of obvious, good startup ideas right now; Elaya's AI-assisted landing page designs and open-source designer skill
+- It picked, I did not use: Elaya's AI-assisted landing page designs and open-source designer skill; Tak reports Anthropic advising removal of unnecessary subagents
 - I used, it missed: Will Manidis on data broker and lab postings revealing AI's frontier
 - It picked, same theme as something I taught, not counted: Kun Chen on minimizing human attention and productivity-boosting workflow changes; Harrison Chase shares LangChain's five-part recipe for company agent harnesses
   why, Will Manidis on data broker and lab postings revealing AI's frontier: I taught this on 3 Nov, in Office hour, 3 Nov: Your sheet is the data.
@@ -69,9 +69,9 @@ Round 2 · 10 things · score 10 of 40
   why, Theo's article explaining what an LLM "harness" is: I taught this on 28 Nov, in Lecture 16: Deriving harness engineering.
 
 How I judge, in my words:
-- I save deep, technical pieces on how AI agents work, such as evals, harnesses, memory and tool calling, and I skip startup idea lists and design or landing page content.
-- I use what backs up or sharpens what I am already teaching, so my saves follow my current lectures more than my own startup plans.
-- I value pieces that read the AI frontier from real signals, like data and lab postings, over general trend or opportunity lists.
+- I save things that match a topic I am teaching in a specific class, like evals, harnesses, agent memory, tool calling, or data as the source of truth.
+- I skip things that are only near my themes, such as productivity workflows, company agent recipes, or data marketplaces, unless they tie to a lesson I taught.
+- I pass on design showcases and tool-advice news, even when they are about AI, because they don't help my students take one system to demo day.
 
 Things I saved:
 1. Essay recommendation urging nontechnical readers to grasp a profound interpretability essay
@@ -97,12 +97,12 @@ me.md:
 # Me
 
 ## My North Star
-By June 2027, I want to become a founder of an AI company, helping one million students apply AI and earn more than they earn now.
+By June 2027, I am the co-founder of 100xEngineers who teaches its live classes, taking C8 students from a written North Star to one AI system they ship and verify themselves by demo day, each one creating real-world impact.
 
 ## How I judge what I save
 Round 1 · 10 things · score -2 of 10
 - Matched (it picked, I used): none
-- It picked, I did not use: Greg Isenberg's list of obvious, good startup ideas right now; Elaya's AI-assisted landing page designs and open-source designer skill
+- It picked, I did not use: Elaya's AI-assisted landing page designs and open-source designer skill; Tak reports Anthropic advising removal of unnecessary subagents
 - I used, it missed: Will Manidis on data broker and lab postings revealing AI's frontier
 - It picked, same theme as something I taught, not counted: Kun Chen on minimizing human attention and productivity-boosting workflow changes; Harrison Chase shares LangChain's five-part recipe for company agent harnesses
   why, Will Manidis on data broker and lab postings revealing AI's frontier: I taught this on 3 Nov, in Office hour, 3 Nov: Your sheet is the data.
@@ -117,12 +117,12 @@ Below are three files about me: me.md, now.md and told.md. Read them first. Foll
 # Me
 
 ## My North Star
-By June 2027, I want to become a founder of an AI company, helping one million students apply AI and earn more than they earn now.
+By June 2027, I am the co-founder of 100xEngineers who teaches its live classes, taking C8 students from a written North Star to one AI system they ship and verify themselves by demo day, each one creating real-world impact.
 
 ## How I judge what I save
 Round 1 · 10 things · score -2 of 10
 - Matched (it picked, I used): none
-- It picked, I did not use: Greg Isenberg's list of obvious, good startup ideas right now; Elaya's AI-assisted landing page designs and open-source designer skill
+- It picked, I did not use: Elaya's AI-assisted landing page designs and open-source designer skill; Tak reports Anthropic advising removal of unnecessary subagents
 - I used, it missed: Will Manidis on data broker and lab postings revealing AI's frontier
 - It picked, same theme as something I taught, not counted: Kun Chen on minimizing human attention and productivity-boosting workflow changes; Harrison Chase shares LangChain's five-part recipe for company agent harnesses
   why, Will Manidis on data broker and lab postings revealing AI's frontier: I taught this on 3 Nov, in Office hour, 3 Nov: Your sheet is the data.
@@ -137,18 +137,18 @@ Round 2 · 10 things · score 10 of 40
   why, Miguel Ríos Berríos on open-sourced harness workflow DSL improvements: I taught this on 31 Oct, in Lecture 10: Tool calling and MCP.
   why, Theo's article explaining what an LLM "harness" is: I taught this on 28 Nov, in Lecture 16: Deriving harness engineering.
 
-Round 3 · 10 things · score 19 of 20
+Round 3 · 10 things · score 20 of 20
 - Matched (it picked, I used): Claimed Chinese paper arguing the loop should write its harness; Google Research's harness²: techniques for self-improving harnesses with fixed models
-- It picked, I did not use: Report: better AI models aren't necessarily attracting more developer usage
+- It picked, I did not use: none
 - I used, it missed: none
 - It picked, same theme as something I taught, not counted: Praise for past.dev, long-term multiplayer memory for AI agents
   why, Claimed Chinese paper arguing the loop should write its harness: I taught this on 22 Nov, in Masterclass: Harness Engineering 2.0.
   why, Google Research's harness²: techniques for self-improving harnesses with fixed models: I taught this on 28 Nov, in Lecture 16: Deriving harness engineering.
 
 How I judge, in my words:
-- I save technical material on how agents actually work, like harnesses, evals, memory, and tool calling, more than general AI news.
-- I skip startup idea lists, design showcases, and market or usage reports, even when they fit my founder goal.
-- I tend to save things that back up topics I'm already teaching or have just taught, and I rarely save things outside that.
+- I save things that connect to what I am teaching C8 right now, like harnesses, evals, agent memory, and data.
+- I use papers, benchmarks, and explainers that give me a clear idea to hand students, not product launches or marketplace news.
+- I skip design tools, subagent advice, and general productivity tips that don't tie to a lesson.
 
 ===== now.md =====
 # Now
@@ -190,12 +190,12 @@ Below are three files about me: me.md, now.md and told.md. Read them first. Foll
 # Me
 
 ## My North Star
-By June 2027, I want to become a founder of an AI company, helping one million students apply AI and earn more than they earn now.
+By June 2027, I am the co-founder of 100xEngineers who teaches its live classes, taking C8 students from a written North Star to one AI system they ship and verify themselves by demo day, each one creating real-world impact.
 
 ## How I judge what I save
 Round 1 · 10 things · score -2 of 10
 - Matched (it picked, I used): none
-- It picked, I did not use: Greg Isenberg's list of obvious, good startup ideas right now; Elaya's AI-assisted landing page designs and open-source designer skill
+- It picked, I did not use: Elaya's AI-assisted landing page designs and open-source designer skill; Tak reports Anthropic advising removal of unnecessary subagents
 - I used, it missed: Will Manidis on data broker and lab postings revealing AI's frontier
 - It picked, same theme as something I taught, not counted: Kun Chen on minimizing human attention and productivity-boosting workflow changes; Harrison Chase shares LangChain's five-part recipe for company agent harnesses
   why, Will Manidis on data broker and lab postings revealing AI's frontier: I taught this on 3 Nov, in Office hour, 3 Nov: Your sheet is the data.
@@ -210,18 +210,18 @@ Round 2 · 10 things · score 10 of 40
   why, Miguel Ríos Berríos on open-sourced harness workflow DSL improvements: I taught this on 31 Oct, in Lecture 10: Tool calling and MCP.
   why, Theo's article explaining what an LLM "harness" is: I taught this on 28 Nov, in Lecture 16: Deriving harness engineering.
 
-Round 3 · 10 things · score 19 of 20
+Round 3 · 10 things · score 20 of 20
 - Matched (it picked, I used): Claimed Chinese paper arguing the loop should write its harness; Google Research's harness²: techniques for self-improving harnesses with fixed models
-- It picked, I did not use: Report: better AI models aren't necessarily attracting more developer usage
+- It picked, I did not use: none
 - I used, it missed: none
 - It picked, same theme as something I taught, not counted: Praise for past.dev, long-term multiplayer memory for AI agents
   why, Claimed Chinese paper arguing the loop should write its harness: I taught this on 22 Nov, in Masterclass: Harness Engineering 2.0.
   why, Google Research's harness²: techniques for self-improving harnesses with fixed models: I taught this on 28 Nov, in Lecture 16: Deriving harness engineering.
 
 How I judge, in my words:
-- I save technical material on how agents actually work, like harnesses, evals, memory, and tool calling, more than general AI news.
-- I skip startup idea lists, design showcases, and market or usage reports, even when they fit my founder goal.
-- I tend to save things that back up topics I'm already teaching or have just taught, and I rarely save things outside that.
+- I save things that connect to what I am teaching C8 right now, like harnesses, evals, agent memory, and data.
+- I use papers, benchmarks, and explainers that give me a clear idea to hand students, not product launches or marketplace news.
+- I skip design tools, subagent advice, and general productivity tips that don't tie to a lesson.
 
 ===== now.md =====
 # Now
@@ -276,31 +276,38 @@ Does that line, read with the rest of my files, support picking this thing? Repl
 # Me
 
 ## My North Star
-By June 2027, I want to become a founder of an AI company, helping one million students apply AI and earn more than they earn now.
+By June 2027, I am the co-founder of 100xEngineers who teaches its live classes, taking C8 students from a written North Star to one AI system they ship and verify themselves by demo day, each one creating real-world impact.
 
 ## How I judge what I save
-Round 1 · 10 things · score 7 of 20
-- Matched (it picked, I used): Harrison Chase shares LangChain's five-part recipe for company agent harnesses
-- It picked, I did not use: Kun Chen on minimizing human attention and productivity-boosting workflow changes; Greg Isenberg's list of obvious, good startup ideas right now; Elaya's AI-assisted landing page designs and open-source designer skill
-- I used, it missed: Tak reports Anthropic advising removal of unnecessary subagents
-  why, Kun Chen on minimizing human attention and productivity-boosting workflow changes: I did not use it. I wish I had.
+Round 1 · 10 things · score -2 of 10
+- Matched (it picked, I used): none
+- It picked, I did not use: Elaya's AI-assisted landing page designs and open-source designer skill; Tak reports Anthropic advising removal of unnecessary subagents
+- I used, it missed: Will Manidis on data broker and lab postings revealing AI's frontier
+- It picked, same theme as something I taught, not counted: Kun Chen on minimizing human attention and productivity-boosting workflow changes; Harrison Chase shares LangChain's five-part recipe for company agent harnesses
+  why, Will Manidis on data broker and lab postings revealing AI's frontier: I taught this on 3 Nov, in Office hour, 3 Nov: Your sheet is the data.
 
-Round 2 · 10 things · score 27 of 30
-- Matched (it picked, I used): Hamel Husain's guide to using decision models for evals, shared by elvis.; Cameron Wolfe's roadmap for building evals on highly subjective tasks.; Theo's article explaining what an LLM "harness" is.
-- It picked, I did not use: Letta's FrontierMemory benchmark evaluates agent memory via downstream task performance.; Browser Use's open-source tool builds verified RL environments from one-line descriptions.; Miguel Ríos Berríos on open-sourced harness workflow DSL improvements.
-- I used, it missed: none
-  why, Letta's FrontierMemory benchmark evaluates agent memory via downstream task performance: I did not use it. I wish I had.
-  why, Miguel Ríos Berríos on open-sourced harness workflow DSL improvements: I did not use it. I wish I had.
+Round 2 · 10 things · score 10 of 40
+- Matched (it picked, I used): Cameron Wolfe's roadmap for building evals on highly subjective tasks.
+- It picked, I did not use: none
+- I used, it missed: Letta's FrontierMemory benchmark evaluates agent memory via downstream task performance.; Miguel Ríos Berríos on open-sourced harness workflow DSL improvements.; Theo's article explaining what an LLM "harness" is.
+- It picked, same theme as something I taught, not counted: Hamel Husain's guide to using decision models for evals, shared by elvis.; Dalton Caldwell highlighting DataVendor, a marketplace for buying and selling data.
+  why, Letta's FrontierMemory benchmark evaluates agent memory via downstream task performance: I taught this on 27 Nov, in Lecture 15: Building a second brain.
+  why, Cameron Wolfe's roadmap for building evals on highly subjective tasks: I taught this on 29 Nov, in Masterclass: Verify and automate.
+  why, Miguel Ríos Berríos on open-sourced harness workflow DSL improvements: I taught this on 31 Oct, in Lecture 10: Tool calling and MCP.
+  why, Theo's article explaining what an LLM "harness" is: I taught this on 28 Nov, in Lecture 16: Deriving harness engineering.
 
-Round 3 · 10 things · score 7 of 10
-- Matched (it picked, I used): Google Research's harness²: techniques for self-improving harnesses with fixed models
-- It picked, I did not use: Recommended reading favoring "coherence" over "taste" in building software; Praise for past.dev, long-term multiplayer memory for AI agents; Claimed Chinese paper arguing the loop should write its harness
+Round 3 · 10 things · score 20 of 20
+- Matched (it picked, I used): Claimed Chinese paper arguing the loop should write its harness; Google Research's harness²: techniques for self-improving harnesses with fixed models
+- It picked, I did not use: none
 - I used, it missed: none
+- It picked, same theme as something I taught, not counted: Praise for past.dev, long-term multiplayer memory for AI agents
+  why, Claimed Chinese paper arguing the loop should write its harness: I taught this on 22 Nov, in Masterclass: Harness Engineering 2.0.
+  why, Google Research's harness²: techniques for self-improving harnesses with fixed models: I taught this on 28 Nov, in Lecture 16: Deriving harness engineering.
 
 How I judge, in my words:
-- I use saves that teach me how to build and evaluate agent harnesses, such as recipes, guides, roadmaps, and explainers.
-- I skip saves about startup ideas, design, opinion pieces, or new tools and benchmarks, even when they sound useful.
-- I save some things hoping I'll use them, like memory, workflow, and DSL ideas, but I rarely get to them.
+- I save things that connect to what I am teaching C8 right now, like harnesses, evals, agent memory, and data.
+- I use papers, benchmarks, and explainers that give me a clear idea to hand students, not product launches or marketplace news.
+- I skip design tools, subagent advice, and general productivity tips that don't tie to a lesson.
 
 ===== now.md =====
 # Now
@@ -323,8 +330,8 @@ Ask me only when my answer changes what you do.
 Never put a deadline on a lecture day.
 Anything for learners must work in a free chat. No paid tool.
 
-The thing I saved: Felix Rieseberg's tutorial on being more ambitious when working with AI models
-The line it named: "I use saves that teach me how to build and evaluate agent harnesses, such as recipes, guides, roadmaps, and explainers."
+The thing I saved: Richard post explaining agent loop, sandbox, S3 git memory backup, and available skills
+The line it named: "I save things that connect to what I am teaching C8 right now, like harnesses, evals, agent memory, and data."
 ```
 
 ## Part 2: turn the miss into a gap
@@ -347,12 +354,12 @@ Below are three files about me: me.md, now.md and told.md. Read them first. Foll
 # Me
 
 ## My North Star
-By June 2027, I want to become a founder of an AI company, helping one million students apply AI and earn more than they earn now.
+By June 2027, I am the co-founder of 100xEngineers who teaches its live classes, taking C8 students from a written North Star to one AI system they ship and verify themselves by demo day, each one creating real-world impact.
 
 ## How I judge what I save
 Round 1 · 10 things · score -2 of 10
 - Matched (it picked, I used): none
-- It picked, I did not use: Greg Isenberg's list of obvious, good startup ideas right now; Elaya's AI-assisted landing page designs and open-source designer skill
+- It picked, I did not use: Elaya's AI-assisted landing page designs and open-source designer skill; Tak reports Anthropic advising removal of unnecessary subagents
 - I used, it missed: Will Manidis on data broker and lab postings revealing AI's frontier
 - It picked, same theme as something I taught, not counted: Kun Chen on minimizing human attention and productivity-boosting workflow changes; Harrison Chase shares LangChain's five-part recipe for company agent harnesses
   why, Will Manidis on data broker and lab postings revealing AI's frontier: I taught this on 3 Nov, in Office hour, 3 Nov: Your sheet is the data.
@@ -367,19 +374,19 @@ Round 2 · 10 things · score 10 of 40
   why, Miguel Ríos Berríos on open-sourced harness workflow DSL improvements: I taught this on 31 Oct, in Lecture 10: Tool calling and MCP.
   why, Theo's article explaining what an LLM "harness" is: I taught this on 28 Nov, in Lecture 16: Deriving harness engineering.
 
-Round 3 · 10 things · score 19 of 20
+Round 3 · 10 things · score 20 of 20
 - Matched (it picked, I used): Claimed Chinese paper arguing the loop should write its harness; Google Research's harness²: techniques for self-improving harnesses with fixed models
-- It picked, I did not use: Report: better AI models aren't necessarily attracting more developer usage
+- It picked, I did not use: none
 - I used, it missed: none
 - It picked, same theme as something I taught, not counted: Praise for past.dev, long-term multiplayer memory for AI agents
   why, Claimed Chinese paper arguing the loop should write its harness: I taught this on 22 Nov, in Masterclass: Harness Engineering 2.0.
   why, Google Research's harness²: techniques for self-improving harnesses with fixed models: I taught this on 28 Nov, in Lecture 16: Deriving harness engineering.
 
 How I judge, in my words:
-- I save technical material on how agents actually work, like harnesses, evals, memory, and tool calling, more than general AI news.
-- I skip startup idea lists, design showcases, and market or usage reports, even when they fit my founder goal.
-- I tend to save things that back up topics I'm already teaching or have just taught, and I rarely save things outside that.
-- I also save posts about reviewing and understanding the code AI writes, not only harnesses, evals, memory, and tool calling.
+- I save things that connect to what I am teaching C8 right now, like harnesses, evals, agent memory, and data.
+- I use papers, benchmarks, and explainers that give me a clear idea to hand students, not product launches or marketplace news.
+- I skip design tools, subagent advice, and general productivity tips that don't tie to a lesson.
+- I save posts about reading and checking AI-written code myself, because I teach that skipping understanding builds debt.
 
 ===== now.md =====
 # Now
@@ -403,8 +410,8 @@ Never put a deadline on a lecture day.
 Anything for learners must work in a free chat. No paid tool.
 
 These are the things I saved this week that passed my checks, each with the line from my files that decided it:
-1. Aaron Levie says agents should eventually choose their own harness | "I save technical material on how agents actually work, like harnesses, evals, memory, and tool calling, more than general AI news."
-2. Alok fine-tuned Qwen3.5-4B into a decision model, reaching 80% accuracy | "Hamel Husain's guide to using decision models for evals, shared by elvis."
+1. Aaron Levie says agents should eventually choose their own harness | "I save things that connect to what I am teaching C8 right now, like harnesses, evals, agent memory, and data."
+2. Martin Tobias says a Claude Code site-performance prompt shows skilled developers still matter | "I save posts about reading and checking AI-written code myself, because I teach that skipping understanding builds debt."
 
 This is what my course notes (the 100x brain) returned when I searched for each one:
 [what the 100x brain returned for each search]
