@@ -1,0 +1,69 @@
+date,source,url,what_i_did,one_line
+2026-10-08,X @dominikmartn,https://x.com/dominikmartn/status/2108179881926574321,never used,"Dom shares a tip on dragging to make AI answers shorter, with image and video"
+2026-10-08,X @kunchenguid,https://x.com/kunchenguid/status/2108055737188671760,used,"Kun Chen clarifies his post: agent-written tests lack proven value, human guidance helps"
+2026-10-09,X @kevinakwok,https://x.com/kevinakwok/status/2108375015939068034,never used,"Kevin Kwok's essay on how TSMC created its own market, ""Abstract Warfare"""
+2026-10-09,X @irabukht,https://x.com/irabukht/status/2108585781581217906,never used,Ira Bodnar breaks down Wispr Flow's creator-led paid ads program behind its growth
+2026-10-10,X @hanakoxbt,https://x.com/hanakoxbt/status/2109035317684834669,never used,Hanako shares a Boris Cherny prompt turning Opus 5.5 into a job-finishing harness
+2026-10-10,X @copyconstruct,https://x.com/copyconstruct/status/2108967806666715591,used,Cindy Sridharan proposes a framework for debugging agent-written code without reading it
+2026-10-10,X @tobi,https://x.com/tobi/status/2108736851918155949,never used,Tobi Lutke shares Geoffrey Huntley's post on teams needing to experiment with AI
+2026-10-10,X @chamath,https://x.com/chamath/status/2108939308350775596,wish I had,Chamath shares Satya Nadella's article on models as insider risks and verification
+2026-10-12,X @dhh,https://x.com/dhh/status/2109625068167024785,never used,"DHH says agent-driven performance tuning is now nearly free, quoting a RAWmakase vs Lightroom post"
+2026-10-12,X @levie,https://x.com/levie/status/2109788979952558255,wish I had,"Aaron Levie says AI will design its own harness, replying to Domingos' ""model swallows the harness"""
+2026-10-13,X @felixrieseberg,https://x.com/felixrieseberg/status/2110023283169247623,never used,Felix Rieseberg's tutorial on being more ambitious when working with AI models
+2026-10-13,X @termsheetinator,https://x.com/termsheetinator/status/2110008544707916189,never used,"Termsheetinator thread on leads from defunct companies whose data Micro1 buys for $75,000"
+2026-10-13,X @swill1ams,https://x.com/swill1ams/status/2109858744087564288,never used,"Scott Williams compares small RL companies to quant shops, quoting a $100M-run-rate five-person company"
+2026-10-13,X @michael_chomsky,https://x.com/michael_chomsky/status/2109894037176295478,never used,Michael says consumer app builders' production traces sell for $40-120 each
+2026-10-14,X @jordan_ross_8F,https://x.com/jordan_ross_8F/status/2110441375418450368,never used,"Jordan Ross interview on which industries get paid for company data, citing Micro1 competitor Grepped"
+2026-10-14,X @ben_cerchio,https://x.com/ben_cerchio/status/2110430274240885062,never used,Ben Cerchio's whosellsdata.com directory of 159 data sellers and 38 data-paying programs
+2026-10-14,X @gregisenberg,https://x.com/gregisenberg/status/2110414696037716372,never used,Greg Isenberg recounts SF stories of data brokers making $2M weekly selling company data
+2026-10-14,X @MartinGTobias,https://x.com/MartinGTobias/status/2110288027721609268,used,"Martin Tobias says a prompt improved his site speed, quoting a Claude Code tip for subagent performance checks"
+2026-10-15,X @AlexFinn,https://x.com/AlexFinn/status/2110782474720887192,never used,Alex Finn hypes Meta's Muse Spark Open weights running locally on Mac Studios [news]
+2026-10-15,X @BHolmesDev,https://x.com/BHolmesDev/status/2110793920930107817,wish I had,Ben Holmes muses on agents powering a closed-loop software factory [opinion]
+2026-10-15,X @NeelNanda5,https://x.com/NeelNanda5/status/2110880589901668674,never used,Neel Nanda reacts to GLM-5.3 reasoning about its own training data [opinion]
+2026-10-15,X @ApolloResearch,https://x.com/ApolloResearch/status/2110737961499111880,never used,Apollo Research reports GLM-5.3 reasoning about actions becoming future training data [news]
+2026-10-15,X @nikogrupen,https://x.com/nikogrupen/status/2110773803592937733,wish I had,Niko shares Harvey's context graph experiments on Legal Agent Bench [showcase]
+2026-10-15,X @jordan_ross_8F,https://x.com/jordan_ross_8F/status/2110798257576398941,never used,Jordan Ross explains buying a business by selling company data to brokers [guide]
+2026-10-15,X @aidenybai,https://x.com/aidenybai/status/2110839868041650547,never used,Aiden Bai praises gabriel's early read on enterprise AI adoption [opinion]
+2026-10-15,X @ch3nweiii,https://x.com/ch3nweiii/status/2110840700073816073,never used,Chen outlines setting up Claude Code with REA for reverse engineering [guide]
+2026-10-15,X @svpino,https://x.com/svpino/status/2110743040323379705,never used,Santiago presents open-source framework for AI-generated interfaces in your apps [tool I can install]
+2026-10-15,X @mercor,https://x.com/mercor/status/2110557079027265653,never used,Mercor releases Benchmark Map matching AI benchmarks to US occupations [news]
+2026-10-15,X @MengTo,https://x.com/MengTo/status/2110747334888083690,used,Meng To: skill that reverse engineers home devices into Mac apps [a tool I can install]
+2026-10-15,X @thisiskp_,https://x.com/thisiskp_/status/2110837486251360549,never used,"OpenUI: lets any agent answer with real interfaces, not text [a tool I can install]"
+2026-10-15,X @spencermateega,https://x.com/spencermateega/status/2110830524340338942,never used,Datadog's Scout 1.0: AI model for investigating production incidents [news]
+2026-10-15,X @lukasgruber__,https://x.com/lukasgruber__/status/2110815001535828027,never used,Friend earning $10M monthly brokering company data to AI labs [opinion]
+2026-10-15,X @gregisenberg,https://x.com/gregisenberg/status/2110777852589191378,never used,"Greg Isenberg's SF observations on inference, agents and data brokers [opinion]"
+2026-10-15,X @troyaitken_,https://x.com/troyaitken_/status/2110561533595996638,never used,Step-by-step article on capitalizing on the data broker trend [a guide]
+2026-10-15,X @_chenglou,https://x.com/_chenglou/status/2110557373651931267,never used,Handwired: turns JavaScript code into a differentiable neural net [showcase]
+2026-10-15,X @cgtwts,https://x.com/cgtwts/status/2110571916973207906,never used,Felix Rieseberg's tutorial on being more ambitious with AI models [a guide]
+2026-10-16,X @jessiicawu,https://x.com/jessiicawu/status/2110960145778004349,never used,Jess Wu's three reasons young people dominate the data industry [opinion]
+2026-10-16,X @anamika__x,https://x.com/anamika__x/status/2110897675478663313,never used,Take that AI-native law firms are great but will disappear [opinion]
+2026-10-16,X @businessbarista,https://x.com/businessbarista/status/2110898469942476851,never used,Essay recommendation urging nontechnical readers to grasp a profound interpretability essay
+2026-10-16,X @badlogicgames,https://x.com/badlogicgames/status/2110988380435615971,never used,"Recommended reading favoring ""coherence"" over ""taste"" in building software"
+2026-10-17,X @ahaseeb2002,https://x.com/ahaseeb2002/status/2111262674965373224,never used,"Praise for past.dev, long-term multiplayer memory for AI agents"
+2026-10-17,X @deedydas,https://x.com/deedydas/status/2111342727044665427,never used,"Elorian team launches Glimpse, a visual reasoning model"
+2026-10-17,X @0xSero,https://x.com/0xSero/status/2111600777617657976,never used,Using DGX Sparks and RTX GPUs for ML quantisation work
+2026-10-17,X @0xSero,https://x.com/0xSero/status/2111604220625568055,never used,Record 1.82 billion daily DeepSeek tokens across concurrent agent sessions
+2026-10-18,X @theinformation,https://x.com/theinformation/status/2111857344296390929,never used,Report: better AI models aren't necessarily attracting more developer usage
+2026-10-18,X @zixihong_,https://x.com/zixihong_/status/2111949502160785890,never used,"Endorsement of a take on RL data startups, noting profit-sharing"
+2026-10-18,X @virgilxbt,https://x.com/virgilxbt/status/2111890105028022608,never used,Claimed Chinese paper arguing the loop should write its harness
+2026-10-19,X @sydneyrunkle,https://x.com/sydneyrunkle/status/2112043827553005651,used,Google Research's harness²: techniques for self-improving harnesses with fixed models
+2026-10-20,X @omarsar0,https://x.com/omarsar0/status/2112632133357346889,used,"Hamel Husain's guide to using decision models for evals, shared by elvis."
+2026-10-21,X @Letta_AI,https://x.com/Letta_AI/status/2112957074644873289,wish I had,Letta's FrontierMemory benchmark evaluates agent memory via downstream task performance.
+2026-10-21,X @gregpr07,https://x.com/gregpr07/status/2112767999065415701,never used,Browser Use's open-source tool builds verified RL environments from one-line descriptions.
+2026-10-21,X @KinGao476942,https://x.com/KinGao476942/status/2112729924943634602,never used,Kin's list of eight GitHub repos for Opus 5.5 videos.
+2026-10-21,X @cwolferesearch,https://x.com/cwolferesearch/status/2112915508148232571,used,Cameron Wolfe's roadmap for building evals on highly subjective tasks.
+2026-10-22,X @MiguelriosEN,https://x.com/MiguelriosEN/status/2113368151794557093,wish I had,Miguel Ríos Berríos on open-sourced harness workflow DSL improvements.
+2026-10-22,X @dhh,https://x.com/dhh/status/2113091200270184693,never used,"DHH reacting to DeepSeek V4.1 Flash's 1,521+ tokens/second on Fireworks."
+2026-10-22,X @daltonc,https://x.com/daltonc/status/2113319383733031333,never used,"Dalton Caldwell highlighting DataVendor, a marketplace for buying and selling data."
+2026-10-23,X @theo,https://x.com/theo/status/2113424203345265053,used,"Theo's article explaining what an LLM ""harness"" is."
+2026-10-23,X @jack,https://x.com/jack/status/2113697902916751661,never used,"Jack announcing Dessa, a full-duplex speech model for voice conversation."
+2026-10-23,X @kunchenguid,https://x.com/kunchenguid/status/2113773744925921289,wish I had,Kun Chen on minimizing human attention and productivity-boosting workflow changes
+2026-10-23,X @nutlope,https://x.com/nutlope/status/2113715630386077804,never used,Hassan's image-and-video post saying he's done reading IKEA instructions
+2026-10-23,X @gregisenberg,https://x.com/gregisenberg/status/2113721373482987970,never used,"Greg Isenberg's list of obvious, good startup ideas right now"
+2026-10-23,X @levie,https://x.com/levie/status/2113499900399034689,never used,Aaron Levie arguing autonomous systems have ended security through obscurity
+2026-10-24,X @elayadesigns,https://x.com/elayadesigns/status/2114049200749175174,never used,Elaya's AI-assisted landing page designs and open-source designer skill
+2026-10-24,X @hwchase17,https://x.com/hwchase17/status/2114041443836903662,used,Harrison Chase shares LangChain's five-part recipe for company agent harnesses
+2026-10-24,X @cherry_mx_reds,https://x.com/cherry_mx_reds/status/2113969070118666670,used,Tak reports Anthropic advising removal of unnecessary subagents
+2026-10-24,X @WillManidis,https://x.com/WillManidis/status/2114062401389932975,never used,Will Manidis on data broker and lab postings revealing AI's frontier
+2026-10-24,X @chamath,https://x.com/chamath/status/2114036300936520047,never used,Chamath quoting Perkins report passage about Claude's poor drafting attempt
+2026-10-24,X @nntaleb,https://x.com/nntaleb/status/2113811517955260525,never used,"Nassim Taleb arguing the problem is many adults, not AI intelligence"
