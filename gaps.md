@@ -2,16 +2,18 @@
 
 What it did · what I would have done · why. Then the fix, and whether it worked.
 
-1. Picked Chen's folder-limit thread (2), a how-to match · would have picked Meng To's post (5) · it links to a skill (a ready-made add-on for Claude) I could install and try the same day, and I still use it.
-   Fix, in me.md: "I use saves that link to a skill or tool I can install and try the same day, even when the post is about a new tool."
-   Worked? On saves it had never seen, the score went from 8 to 18 of 30. On the five saves that showed the gap, it still picked number 2.
+1. It picked 14 and 2 and skipped 1, Sully reviewing all code · I would also have picked 1 · I taught it on 10 Oct in Lecture 6: Databases and domain modelling: "Every round you skip understanding adds to a debt"
+   Fix, in me.md: "I also save posts about reviewing and understanding the code AI writes, not only harnesses, evals, memory, and tool calling."
+   Worked? On the fourteen saves it came from: -1 to 9 of 20. On ten saves it had never seen: 0 of 10 before and after.
 
-2. Its one line for the Meng To post said "reverse engineering home devices" and left out the skill · I would have kept what the post gives me · a thing I can install is what I act on.
-   Fix, in the list prompt: each line now ends with what it gives me, in square brackets.
-   Worked? No. It still missed that post. Open.
+2. It skipped Chamath highlights Satya Nadella's article on models as insider risks, verification, evidence, twice · I would have picked it · I taught it on 29 Nov in Masterclass: Verify and automate: "You can only hand over what you can check."
+   Fix: open. Nothing in me.md says I teach what can be checked.
 
-3. The second chat said no to 2 of the 3 picks I had used · I would have kept them · it reads my lines too narrowly.
-   Fix, in the check: its no is a flag for me to look at, not a stop.
+3. The weekly digest left out Chris Saum wants to fund founders building specialized models on company data · I would have led with it · I taught it on 3 Nov in Office hour, 3 Nov: Your sheet is the data: "Coinbase reported doing this for fraud prevention and beating frontier models on that task at lower cost"
+   Fix: open.
 
-4. The first weekly digest named three things, and I used none of them. The one post I used that week was not in it · I would have led with the Meng To post · same reason as gap 1.
-   Fix: open. More why lines in me.md, in my own words, before round 4.
+4. It skipped Chris Pisarski post on founders pursuing AEO, with steps for ChatGPT and Claude prompts, even after the fix · I would have picked it · I taught it on 28 Nov in Lecture 16: Deriving harness engineering.
+   Fix: open.
+
+5. The second chat said yes to all nine picks in the tests, the wrong one too · I would have stopped that one · it checks whether a pick can be argued, and almost any pick can.
+   Fix, in the check: its yes means nothing. Only its no is a flag. What I missed was never picked, so no check on picks can see it. Those go here instead.

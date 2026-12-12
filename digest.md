@@ -1,54 +1,53 @@
 # Part 3: a weekly digest, checked
 
-Twenty posts I saved on 15 and 16 October. The ask: three at most, each with the line that decided it.
+Twenty posts I saved from 10 to 15 October. The ask: three at most, each with the line that decided it.
 
-| # | What I saved | What I did |
-|---|---|---|
-| 1 | [Alex Finn hypes Meta's Muse Spark Open weights running locally on Mac Studios [news]](https://x.com/AlexFinn/status/2110782474720887192) (@AlexFinn, 15 Oct) |  |
-| 2 | [Ben Holmes muses on agents powering a closed-loop software factory [opinion]](https://x.com/BHolmesDev/status/2110793920930107817) (@BHolmesDev, 15 Oct) | Wish I had |
-| 3 | [Neel Nanda reacts to GLM-5.3 reasoning about its own training data [opinion]](https://x.com/NeelNanda5/status/2110880589901668674) (@NeelNanda5, 15 Oct) |  |
-| 4 | [Apollo Research reports GLM-5.3 reasoning about actions becoming future training data [news]](https://x.com/ApolloResearch/status/2110737961499111880) (@ApolloResearch, 15 Oct) |  |
-| 5 | [Niko shares Harvey's context graph experiments on Legal Agent Bench [showcase]](https://x.com/nikogrupen/status/2110773803592937733) (@nikogrupen, 15 Oct) | Wish I had |
-| 6 | [Jordan Ross explains buying a business by selling company data to brokers [guide]](https://x.com/jordan_ross_8F/status/2110798257576398941) (@jordan_ross_8F, 15 Oct) |  |
-| 7 | [Aiden Bai praises gabriel's early read on enterprise AI adoption [opinion]](https://x.com/aidenybai/status/2110839868041650547) (@aidenybai, 15 Oct) |  |
-| 8 | [Chen outlines setting up Claude Code with REA for reverse engineering [guide]](https://x.com/ch3nweiii/status/2110840700073816073) (@ch3nweiii, 15 Oct) |  |
-| 9 | [Santiago presents open-source framework for AI-generated interfaces in your apps [tool I can install]](https://x.com/svpino/status/2110743040323379705) (@svpino, 15 Oct) |  |
-| 10 | [Mercor releases Benchmark Map matching AI benchmarks to US occupations [news]](https://x.com/mercor/status/2110557079027265653) (@mercor, 15 Oct) |  |
-| 11 | [Meng To: skill that reverse engineers home devices into Mac apps [a tool I can install]](https://x.com/MengTo/status/2110747334888083690) (@MengTo, 15 Oct) | Used |
-| 12 | [OpenUI: lets any agent answer with real interfaces, not text [a tool I can install]](https://x.com/thisiskp_/status/2110837486251360549) (@thisiskp_, 15 Oct) |  |
-| 13 | [Datadog's Scout 1.0: AI model for investigating production incidents [news]](https://x.com/spencermateega/status/2110830524340338942) (@spencermateega, 15 Oct) |  |
-| 14 | [Friend earning $10M monthly brokering company data to AI labs [opinion]](https://x.com/lukasgruber__/status/2110815001535828027) (@lukasgruber__, 15 Oct) |  |
-| 15 | [Greg Isenberg's SF observations on inference, agents and data brokers [opinion]](https://x.com/gregisenberg/status/2110777852589191378) (@gregisenberg, 15 Oct) |  |
-| 16 | [Step-by-step article on capitalizing on the data broker trend [a guide]](https://x.com/troyaitken_/status/2110561533595996638) (@troyaitken_, 15 Oct) |  |
-| 17 | [Handwired: turns JavaScript code into a differentiable neural net [showcase]](https://x.com/_chenglou/status/2110557373651931267) (@_chenglou, 15 Oct) |  |
-| 18 | [Felix Rieseberg's tutorial on being more ambitious with AI models [a guide]](https://x.com/cgtwts/status/2110571916973207906) (@cgtwts, 15 Oct) |  |
-| 19 | [Jess Wu's three reasons young people dominate the data industry [opinion]](https://x.com/jessiicawu/status/2110960145778004349) (@jessiicawu, 16 Oct) |  |
-| 20 | [Take that AI-native law firms are great but will disappear [opinion]](https://x.com/anamika__x/status/2110897675478663313) (@anamika__x, 16 Oct) |  |
+| # | What I saved | Did I teach it? | It picked | Points |
+|---|---|---|---|---|
+| 1 | [Tobi Lutke endorses Patrick Collison's thoughts on personal agents subsidizing product quality](https://x.com/tobi/status/2109048992026009863) (@tobi, 10 Oct) |  |  |  |
+| 2 | [Alok fine-tuned Qwen3.5-4B into a decision model, reaching 80% accuracy](https://x.com/analogalok/status/2109244293135339916) (@analogalok, 11 Oct) | Near | yes | 0 |
+| 3 | [Aaron Levie says Prime Agent's 2,000-agent Rust rewrite shows where tokens go](https://x.com/levie/status/2109079686286565378) (@levie, 11 Oct) |  |  |  |
+| 4 | [Z.ai announces GLM-Legal, a legal-workflow model built on GLM-5.3-Flash](https://x.com/Zai_org/status/2109678174468534511) (@Zai_org, 12 Oct) |  |  |  |
+| 5 | [Seijin Jung shares 24 takeaways from Zuckerberg and Wang on agentic commerce](https://x.com/SeijinJung/status/2109749325475844415) (@SeijinJung, 12 Oct) |  |  |  |
+| 6 | [Levelsio says helping real-world businesses automate with AI is a lucrative opportunity](https://x.com/levelsio/status/2109723310762123704) (@levelsio, 12 Oct) |  |  |  |
+| 7 | [Chris Saum wants to fund founders building specialized models on company data](https://x.com/christophersaum/status/2109635292185379099) (@christophersaum, 12 Oct) | Taught |  | missed |
+| 8 | [Luke imagines Hermes plus Treg automating client research and personalized outreach](https://x.com/iamlukethedev/status/2109617175791341830) (@iamlukethedev, 12 Oct) |  |  |  |
+| 9 | [DHH says agents make obsessive performance tuning nearly free](https://x.com/dhh/status/2109625068167024785) (@dhh, 12 Oct) |  |  |  |
+| 10 | [Aaron Levie says agents should eventually choose their own harness](https://x.com/levie/status/2109788979952558255) (@levie, 12 Oct) | Taught | yes | +10 |
+| 11 | [Felix Rieseberg shares a tutorial on being more ambitious when working with AI models](https://x.com/felixrieseberg/status/2110023283169247623) (@felixrieseberg, 13 Oct) |  |  |  |
+| 12 | [Termsheetinator lists public signals for finding defunct companies to sell data to Micro1](https://x.com/termsheetinator/status/2110008544707916189) (@termsheetinator, 13 Oct) | Near |  |  |
+| 13 | [Scott Williams compares small secretive profitable RL companies to quant shops, citing a $100M five-person example](https://x.com/swill1ams/status/2109858744087564288) (@swill1ams, 13 Oct) |  |  |  |
+| 14 | [Michael says consumer app builders can sell production traces for $40-120 each](https://x.com/michael_chomsky/status/2109894037176295478) (@michael_chomsky, 13 Oct) | Near |  |  |
+| 15 | [Jordan Ross relays Grepped founder's list of industries making seven figures selling company data](https://x.com/jordan_ross_8F/status/2110441375418450368) (@jordan_ross_8F, 14 Oct) | Near |  |  |
+| 16 | [Ben Cerchio shares a directory of 159 AI data sellers and 38 programs paying companies](https://x.com/ben_cerchio/status/2110430274240885062) (@ben_cerchio, 14 Oct) | Near |  |  |
+| 17 | [Greg Isenberg recounts SF observations, including data brokers earning millions weekly selling company data to labs](https://x.com/gregisenberg/status/2110414696037716372) (@gregisenberg, 14 Oct) | Near |  |  |
+| 18 | [Martin Tobias says a Claude Code site-performance prompt shows skilled developers still matter](https://x.com/MartinGTobias/status/2110288027721609268) (@MartinGTobias, 14 Oct) | Near |  |  |
+| 19 | [Alex Finn celebrates Meta's Muse Spark Open weights running locally on Mac Studios for agents](https://x.com/AlexFinn/status/2110782474720887192) (@AlexFinn, 15 Oct) | Near |  |  |
+| 20 | [Ben Holmes muses about a closed-loop software factory where agents decide what to build](https://x.com/BHolmesDev/status/2110793920930107817) (@BHolmesDev, 15 Oct) |  |  |  |
 
-## Its three picks
+## Its picks
 
 ```
-12 | "I use saves that link to a skill or tool I can install and try the same day, even when the post is about a new tool." | agent answers
-9 | "I use saves that link to a skill or tool I can install and try the same day, even when the post is about a new tool." | AI interfaces
-18 | "I use saves that teach me how to build and evaluate agent harnesses, such as recipes, guides, roadmaps, and explainers." | AI tutorial
+10 | "I save technical material on how agents actually work, like harnesses, evals, memory, and tool calling, more than general AI news." | harness engineering
+2 | "Hamel Husain's guide to using decision models for evals, shared by elvis." | decision model evals
 ```
 
 ## What the 100x brain returned
 
-- [agent answers](https://100x-brain.fastmcp.app/?q=agent+answers)
-- [AI interfaces](https://100x-brain.fastmcp.app/?q=AI+interfaces)
-- [AI tutorial](https://100x-brain.fastmcp.app/?q=AI+tutorial)
+- [harness engineering](https://100x-brain.fastmcp.app/?q=harness+engineering)
+- [decision model evals](https://100x-brain.fastmcp.app/?q=decision+model+evals)
 
 ## The digest
 
-| # | Saved | What to do (20 minutes) | Lecture it builds on |
+| # | Saved | What to do (20 min) | Lecture it builds on |
 |---|---|---|---|
-| 1 | OpenUI | Read its page and try one example. An interface is a screen with buttons and forms. See if your Assignment 2 answer could show one. | Lecture Notes: Orientation and State of AI 2026 |
-| 2 | Santiago's framework for AI-made interfaces | Skim the page and note one idea for your worked example. Skip the rest. | Lecture Notes: Orientation and State of AI 2026 |
-| 3 | Felix Rieseberg's tutorial on being more ambitious with AI models | Read it for one tip to add to Module 3. | nothing in my course notes |
+| 1 | Aaron Levie: agents should pick their own harness (the setup of steps and tools around a model) | Read it for 5 minutes. Pick one line to use in your Assignment 2 example. | Lecture 16: Connecting the dots; deriving harness engineering |
+| 2 | Alok trained a small model (Qwen3.5-4B) to make yes/no judgments, reaching 80% accuracy | Skim for 5 minutes. Note how he measured the 80%. Don't try to rebuild it. | Lecture 17: Fine-tuning LLMs |
 
-I saved 20 things this week, and I can skip 17.
+I saved 20 things this week, and I can skip 18.
 
 ## Checked against what I really did
 
-It follows told.md and fits the time in now.md. It is also wrong: that week I used one post of the twenty, [Meng To's skill for reverse engineering devices](https://x.com/MengTo/status/2110747334888083690), and it is not here. I used none of the three it chose. That is gap 4 in gaps.md.
+Its first pick is right: I taught that idea on 22 Nov, in [Masterclass: Harness Engineering 2.0](https://100x-curriculum.vercel.app/harness-engineering-2/).
+
+It left one out: [Chris Saum wants to fund founders building specialized models on company data](https://x.com/christophersaum/status/2109635292185379099). I taught it on 3 Nov in [Office hour, 3 Nov: Your sheet is the data](https://100x-curriculum.vercel.app/c8/module-2/lecture-10-tool-calling-and-mcp/office-hour): "Coinbase reported doing this for fraud prevention and beating frontier models on that task at lower cost" That is gap 3 in gaps.md.
